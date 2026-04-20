@@ -26,6 +26,11 @@ public class TaskController {
     public void dalete(@PathVariable Long id){
         service.deleteTask(id);
     }
+    @PutMapping("/{id}")
+    public Task update(@PathVariable Long id, @RequestBody Task updatedtask){
+        return service.updateTask(id,updatedtask);
+    }
+
 
 
 }
